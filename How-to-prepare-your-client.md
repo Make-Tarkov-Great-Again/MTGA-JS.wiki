@@ -14,3 +14,5 @@
 ![image](https://user-images.githubusercontent.com/93278696/192359373-205a2ea9-bf8a-4e32-ae51-582a291cf3a5.png)
 8. Copy and replace the Assembly-CShark.dll into EscapeFromTarkov_Data/Managed.
 ![image](https://user-images.githubusercontent.com/93278696/192359638-7ffc439c-a350-4579-953f-ef2ea002699a.png)
+
+Your client is now ready to go.
