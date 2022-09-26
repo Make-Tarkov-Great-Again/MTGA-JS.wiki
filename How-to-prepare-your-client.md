@@ -7,7 +7,7 @@
 ![image](https://user-images.githubusercontent.com/93278696/192358200-bc126ccc-a822-4ee4-8712-b25eea8e2c4a.png)
 4. Install the latest BepInEx from [here](https://docs.bepinex.dev/articles/user_guide/installation/index.html).
 ![image](https://user-images.githubusercontent.com/93278696/192358651-22a1cf7c-32d3-459d-9d58-ec566278cdff.png)
-5. Start the game once, so bepinex can create the necessary folders.
+5. Start the game once, so bepinex can create the necessary folders. The game will close instantly, which is fine.
 ![image](https://user-images.githubusercontent.com/93278696/192358951-2a6173a2-891b-45ff-b4b4-cb23d6c6700b.png)
 6. Download the latest binaries from [here](https://github.com/paulov-t/SIT.Tarkov.Core/releases).
 7. Copy the SIT.A.Tarkov.Core.dll to the BepInEx/plugins folder.
