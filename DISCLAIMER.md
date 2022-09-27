@@ -1,0 +1,1 @@
+**_Guide is subject to change as the project progresses_**
