@@ -23,10 +23,10 @@ When naming your directory, do not use any special characters or spaces to avoid
 ### 6. [Download the latest BepInEx binaries plugin from here](https://github.com/Make-Tarkov-Great-Again/Tarkov-binaries/releases)
 ### 7. Copy the `MTGA.Core.dll` to the `BepInEx/plugins` folder.
 
-![image](https://user-images.githubusercontent.com/93278696/192359373-205a2ea9-bf8a-4e32-ae51-582a291cf3a5.png)
+![image](https://user-images.githubusercontent.com/21200584/193414208-e0086d3d-e317-448c-97a0-9564c90fc7b1.png)
 
 ### 8. Copy and replace the `Assembly-CSharp.dll` into `EscapeFromTarkov_Data/Managed`.
 
-![image](https://user-images.githubusercontent.com/93278696/192359638-7ffc439c-a350-4579-953f-ef2ea002699a.png)
+![image](https://user-images.githubusercontent.com/21200584/193414236-0709d211-c3e8-4679-8d32-2c27b1c89692.png)
 
 # Your client is now ready to go!
