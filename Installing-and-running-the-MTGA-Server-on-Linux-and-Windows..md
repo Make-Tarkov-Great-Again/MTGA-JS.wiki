@@ -1,5 +1,6 @@
 This guide will show you how to install and run the MTGA Server with NodeJS on both Linux and Windows
 
+* if you dont understand something please DM Pixel#5096 on Discord about what you have issues with
 ((for *NIX users))
 `commands` are often preceeded with a $ or a #, a # indicates that the command should be ran as root (with sudo), $ indicates it should be ran as a normal user
 ((for *NIX users))
