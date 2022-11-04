@@ -1,8 +1,10 @@
 This guide will show you how to install and run the MTGA Server with NodeJS on both Linux and Windows
 
 * if you dont understand something please DM Pixel#5096 on Discord about what you have issues with
+
 ((for *NIX users))
 `commands` are often preceeded with a $ or a #, a # indicates that the command should be ran as root (with sudo), $ indicates it should be ran as a normal user
+
 ((for *NIX users))
 # 1. Installing NodeJS
 ((for Windows users))
@@ -119,7 +121,7 @@ run `npm start` if that does not work use `node ./`
 
 run $ `node ./`
 
-### using vscode on windows
+### Using vscode on windows
 in terminal, enter `npm start` [pic as reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086557275533424/image.png),
 when the terminal says `Server is listening at 127.0.0.1:443` [pic for reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086756861476925/image.png), ctrl+click the ip-address to open web-launcher 
 
