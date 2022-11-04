@@ -65,6 +65,7 @@ Window's terminal emulators
 * Command Prompt
 * Powershell
 * Command Terminal
+* vscode
 
 Common Linux terminal emulator
 * Konsole
@@ -81,6 +82,10 @@ then download the MTGA server's source code and store it somewhere
 [Navigate to the server's source code directory](https://riptutorial.com/cmd/example/8646/navigating-in-cmd)
 
  and run $ `npm install mtga-backend`
+
+### in vscode on windows
+open the server folder in vscode by right-clicking on folder and open with vscode, 
+open the terminal in vscode and enter `npm install`
 
 ### On Arch Linux
 tell the system to use the correct version of nodejs $ `nvm use 18.7.0`
@@ -113,5 +118,9 @@ run `npm start` if that does not work use `node ./`
 ### Windows's Powershell and *NIX
 
 run $ `node ./`
+
+### using vscode on windows
+in terminal, enter `npm start` [pic as reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086557275533424/image.png),
+when the terminal says `Server is listening at 127.0.0.1:443` [pic for reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086756861476925/image.png), ctrl+click the ip-address to open web-launcher 
 
 
