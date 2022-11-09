@@ -83,7 +83,7 @@ then download the MTGA server's source code and store it somewhere
 
 [Navigate to the server's source code directory](https://riptutorial.com/cmd/example/8646/navigating-in-cmd)
 
- and run $ `npm install mtga-backend`
+ and run $ `npm install`
 
 ### in vscode on windows
 open the server folder in vscode by right-clicking on folder and open with vscode, 
@@ -94,7 +94,7 @@ tell the system to use the correct version of nodejs $ `nvm use 18.7.0`
 
 [Navigate to the server's source code directory](https://www.redhat.com/sysadmin/navigating-filesystem-linux-terminal)
 
- and run `npm install mtga-backend`
+ and run `npm install`
 
 ### On other *NIX systems
 
@@ -102,7 +102,7 @@ Your system might be configured to use another NodeJS version by default, please
 
 [Navigate to the server's source code directory](https://www.redhat.com/sysadmin/navigating-filesystem-linux-terminal)
 
- and run `npm install mtga-backend`
+ and run `npm install`
 
 # 3. Running the server
 
