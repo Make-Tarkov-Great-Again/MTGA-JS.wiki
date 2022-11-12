@@ -124,5 +124,9 @@ run $ `node ./`
 ### Using vscode on windows
 in terminal, enter `npm start` [pic as reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086557275533424/image.png),
 when the terminal says `Server is listening at 127.0.0.1:443` [pic for reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086756861476925/image.png), ctrl+click the ip-address to open web-launcher 
-
+# Troubleshooting
+## Windows
+#### Cannot find module ..npm-cli.js
+If you get the `
+Cannot find module 'C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js'` error at anytime, re-install NodeJS (see Step 1)
 
