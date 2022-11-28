@@ -85,9 +85,11 @@ then download the MTGA server's source code and store it somewhere
 
  and run $ `npm install`
 
-### in vscode on windows
-open the server folder in vscode by right-clicking on folder and open with vscode, 
-open the terminal in vscode and enter `npm install`
+### With VS Code on Windows
+open the server folder in vscode by right-clicking on folder and open with vscode
+![image](https://user-images.githubusercontent.com/21200584/204309812-99955ed3-9ed9-4206-85b4-4bcc19f308d7.png)
+
+Toggle Terminal and enter `npm install`
 
 ### On Arch Linux
 tell the system to use the correct version of nodejs $ `nvm use 18.7.0`
