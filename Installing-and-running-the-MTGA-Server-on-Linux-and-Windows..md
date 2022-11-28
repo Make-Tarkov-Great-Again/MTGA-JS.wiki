@@ -123,9 +123,13 @@ run `npm start` if that does not work use `node ./`
 
 run $ `node ./`
 
-### Using vscode on windows
-in terminal, enter `npm start` [pic as reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086557275533424/image.png),
-when the terminal says `Server is listening at 127.0.0.1:443` [pic for reference](https://cdn.discordapp.com/attachments/809576745321758721/1038086756861476925/image.png), ctrl+click the ip-address to open web-launcher 
+### Using VSCode on Windows
+In the Terminal, enter `npm start`, and wait for the `Server is listening at ***` prompt
+
+`CTRL` + `Left-click` the IP address shown to open the Web-based Launcher
+
+![image](https://cdn.discordapp.com/attachments/809576745321758721/1038086557275533424/image.png)
+
 # Troubleshooting
 ## Windows
 #### Cannot find module ..npm-cli.js
