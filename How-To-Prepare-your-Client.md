@@ -1,4 +1,4 @@
-# As of 11/29/22 - The only version supported is 0.12.12.32.20243 #
+# It is recommended to use the Latest Client #
 ### 1. Create directory for your Client
 When naming your directory, do not use any special characters or spaces to avoid conflicts later on when connecting with the web-launcher
 
