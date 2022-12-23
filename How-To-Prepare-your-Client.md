@@ -12,7 +12,7 @@ When naming your directory, do not use any special characters or spaces to avoid
 
 ![image](https://user-images.githubusercontent.com/93278696/192358200-bc126ccc-a822-4ee4-8712-b25eea8e2c4a.png)
 
-### 4. [Install the latest BepInEx from here](https://docs.bepinex.dev/articles/user_guide/installation/index.html)
+### 4. [Download BepInEx 5.4.21 from here](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.21)
 
 ![image](https://user-images.githubusercontent.com/93278696/192358651-22a1cf7c-32d3-459d-9d58-ec566278cdff.png)
 
