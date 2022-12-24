@@ -7,23 +7,16 @@ This guide will show you how to install and run the MTGA Server with NodeJS on b
 
 ((for *NIX users))
 # 1. Installing NodeJS
-((for Windows users))
 
-Open a new tab for the [NodeJS v18.7.0 downloads](https://nodejs.org/download/release/v18.7.0/)
-and download the apropriate NodeJS version for your operating system.
-
-((for Windows users))
 ***
 
 ### For 32 Bit Windows user download and run
-
-`node-v18.7.0-x86.msi`
+[NodeJS v18.7.0 32-bit Download](https://nodejs.org/download/release/v18.7.0/node-v18.7.0-x86.msi)
 
 after it is installed restart your system
 
 ### For 64 Bit Windows user download and run
-
-`node-v18.7.0-x64.msi`
+[NodeJS v18.7.0 64-bit Download](https://nodejs.org/download/release/v18.7.0/node-v18.7.0-x64.msi)
 
 after it is installed restart your system
 
