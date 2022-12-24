@@ -56,7 +56,7 @@ Install the node package `pkg_add node`
 # 2. Installing the server
 First. Open a terminal emulator the following are valid options
 
-Window's terminal emulators
+Window's terminal 
 * Command Prompt
 * Powershell
 * Command Terminal
