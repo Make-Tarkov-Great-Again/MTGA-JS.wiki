@@ -71,7 +71,8 @@ Common Linux terminal emulator
 * xfce4-terminal
 * Gnome Terminal
 
-then download the MTGA server's source code and store it somewhere
+then download the [MTGA server's source code](https://github.com/Make-Tarkov-Great-Again/MTGA-Backend) as a zip file and store it somewhere
+![](https://bpb-us-e1.wpmucdn.com/sites.northwestern.edu/dist/b/3044/files/2021/05/github.png)
 ### On Windows
 
 [Navigate to the server's source code directory](https://riptutorial.com/cmd/example/8646/navigating-in-cmd)
