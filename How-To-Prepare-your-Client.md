@@ -25,7 +25,7 @@
 ![image](https://user-images.githubusercontent.com/93278696/192358951-2a6173a2-891b-45ff-b4b4-cb23d6c6700b.png)
 <br>
 <br>
-# 6. [Download the latest BepInEx binaries plugin from here](https://github.com/Make-Tarkov-Great-Again/Tarkov-binaries/releases)
+# 6. [Download the latest BepInEx binaries plugin from here](https://github.com/Make-Tarkov-Great-Again/MTGA-Binaries/releases/latest)
 <br>
 <br>
 ## 7. Copy the `MTGA.Core.dll` to the `BepInEx/plugins` folder.
