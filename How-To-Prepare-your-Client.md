@@ -25,16 +25,17 @@
 ![image](https://user-images.githubusercontent.com/93278696/192358951-2a6173a2-891b-45ff-b4b4-cb23d6c6700b.png)
 <br>
 <br>
+
 # 6. [Download the latest BepInEx binaries plugin from here](https://github.com/Make-Tarkov-Great-Again/MTGA-Binaries/releases/latest)
 <br>
-<br>
-## 7. Copy the `MTGA.Core.dll` to the `BepInEx/plugins` folder.
-![1](https://user-images.githubusercontent.com/21200584/193414848-c693bd69-3ae6-4dff-9bb8-c990b69419d4.png)
+
+## 7. Copy the `MTGA.Core.dll` to the `BepInEx/plugins` folder
+![image](https://user-images.githubusercontent.com/21200584/193414848-c693bd69-3ae6-4dff-9bb8-c990b69419d4.png)
 <br>
 <br>
 
 ## 8. Copy and replace the `Assembly-CSharp.dll` into `EscapeFromTarkov_Data/Managed`.
-![2](https://user-images.githubusercontent.com/21200584/193414840-a895b889-6a35-4d83-bd72-e30ae5604b3e.png)
+![image](https://user-images.githubusercontent.com/21200584/193414840-a895b889-6a35-4d83-bd72-e30ae5604b3e.png)
 <br>
 <br>
 
